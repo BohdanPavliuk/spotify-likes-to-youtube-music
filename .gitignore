@@ -1,0 +1,13 @@
+# Personal notes and transfer state for Claude Code
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Logins and progress live in ~/spotify-to-ytmusic, but never commit copies of them
+spotify_login.json
+youtube_login.json
+progress.json
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
