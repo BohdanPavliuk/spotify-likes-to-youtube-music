@@ -48,8 +48,8 @@ The script reads your likes through the Spotify Web API, which needs an app of y
 ### 3. Get the script
 
 ```
-git clone <this repository's URL>
-cd <the folder it created>
+git clone https://github.com/BohdanPavliuk/spotify-likes-to-youtube-music.git
+cd spotify-likes-to-youtube-music
 ```
 
 Or download `likes.py` alone. It is the only file you need.
@@ -155,3 +155,7 @@ Why some things are done this way:
 - **The Spotify login uses PKCE**, so no client secret is stored.
 - **`hidden` matches the two Spotify lists by position and date, not by id.** With `market` set, Spotify can return the id of a replacement track, and it removed the `linked_from` field in February 2026.
 - **ytmusicapi is pinned to 1.12.4**, because the library breaks whenever YouTube changes something.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
